@@ -1,4 +1,27 @@
-## Hi there 👋
+# Indivar Sysmans
+### Aspiring Ethical Hacker | Cybersecurity Learner
+
+Welcome to my cybersecurity portfolio!
+
+I'm a 16-year-old aspiring ethical hacker from Belgium, learning cybersecurity through hands-on practice and practical labs.
+
+## Skills
+- Linux
+- Kali Linux
+- Networking Fundamentals
+- Basic Penetration Testing
+
+## Learning Platforms
+- TryHackMe
+
+## Current Goals
+- Improve my Linux skills
+- Learn networking and web security
+- Practice ethical hacking in authorized environments
+- Build practical cybersecurity projects
+
+## Contact
+GitHub: [Your GitHub Profile]
 
 <!--
 **Indivarsysmans-web/Indivarsysmans-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
