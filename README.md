@@ -21,7 +21,7 @@ I'm a 16-year-old aspiring ethical hacker from Belgium, learning cybersecurity t
 - Build practical cybersecurity projects
 
 ## Contact
-GitHub: [Your GitHub Profile]
+GitHub: Indivarsysmans-web
 
 <!--
 **Indivarsysmans-web/Indivarsysmans-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
